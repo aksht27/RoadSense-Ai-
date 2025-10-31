@@ -1,4 +1,4 @@
-# 🛣️ RoadSense AI Hub
+# RoadSense AI Hub
 
 > **AI-powered smart city platform for road infrastructure monitoring, defect detection, and predictive maintenance**
 
